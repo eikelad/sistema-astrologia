@@ -1,73 +1,50 @@
-# Welcome to your Lovable project
+# 🔮 Sistema de Astrologia (React + TypeScript)
 
-## Project info
+Aplicação web feita em **React + TypeScript** para calcular rapidamente informações astrológicas a partir de dados de nascimento (data, hora e cidade), como:
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+- **Signo solar**
+- **Ascendente**
+- **Descendente**
+- (opcional) exibição de infos extras do mapa, dependendo do que você implementou
 
-## How can I edit this code?
+> Foco em UX simples: poucos passos, sugestões de cidades (autocomplete) e visual dark/místico.
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## 🧩 Funcionalidades
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+- Formulário de nascimento:
+  - Data de nascimento
+  - Hora de nascimento
+  - Cidade (com **autocomplete** e seleção)
+- Base local de cidades (ou busca em lista) com metadados (ex.: estado, país, timezone/coords)
+- Cálculo e exibição do resultado em tela
+- Validações básicas (campos obrigatórios, hora válida etc.)
+- UI responsiva (mobile-first)
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## 🛠️ Stack
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- **React**
+- **TypeScript**
+- **Tailwind CSS**
+- **lucide-react**
+- **shadcn/ui**
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## 🚀 Como rodar localmente
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Pré-requisitos
+- Node.js (recomendado: 18+)
+- npm / pnpm / yarn
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### Instalação
+```bash
+# clone
+git clone <URL_DO_REPO>
+cd <PASTA_DO_PROJETO>
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+# instalar deps
+npm install
